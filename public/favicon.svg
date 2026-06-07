@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Dark Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    
+    <!-- Pastel Indigo/Purple Glow Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9bbbf2" />
+      <stop offset="50%" stop-color="#c3b4fc" />
+      <stop offset="100%" stop-color="#f2a3c2" />
+    </linearGradient>
+
+    <!-- Bar Gradients using local palette -->
+    <linearGradient id="barBlue" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#9bbbf2" />
+    </linearGradient>
+    <linearGradient id="barPink" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#f2a3c2" />
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#c3b4fc" />
+    </linearGradient>
+    <linearGradient id="barEmerald" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#96e3c1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Circle (Circular Frame) -->
+  <circle cx="256" cy="256" r="236" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="18" />
+
+  <!-- 4 Rounded Bars (Unsorted state to indicate sorting action) -->
+  <!-- Bar 1 (Medium - Blue): x=116, width=55, height=160 -->
+  <rect x="116" y="220" width="55" height="160" rx="27.5" fill="url(#barBlue)" />
+
+  <!-- Bar 2 (Short - Pink): x=191, width=55, height=100 -->
+  <rect x="191" y="280" width="55" height="100" rx="27.5" fill="url(#barPink)" />
+
+  <!-- Bar 3 (Tall - Violet): x=266, width=55, height=240 -->
+  <rect x="266" y="140" width="55" height="240" rx="27.5" fill="url(#barViolet)" />
+
+  <!-- Bar 4 (Medium-Tall - Emerald): x=341, width=55, height=180 -->
+  <rect x="341" y="200" width="55" height="180" rx="27.5" fill="url(#barEmerald)" />
+</svg>
